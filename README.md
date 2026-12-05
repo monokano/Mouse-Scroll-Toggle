@@ -1,5 +1,7 @@
 ![Mouse Scroll Toggle icon](img/icon.png)
 
+**日本語** | [English](README.en.md)
+
 # Mouse Scroll Toggle
 
 macOS用デスクトップアプリ
