@@ -246,9 +246,18 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
 
     // MARK: - アクション
 
+    /// Macを制御する許可を求め、システム設定の許可の画面も開く。
+    /// OS の許可ダイアログはアプリごとに一度しか出ない（表示済みの記録は
+    /// ~/Library/Preferences/com.apple.universalaccessAuthWarning.plist に残り、
+    /// ユーザーが許可の一覧からアプリを削除しても消えない）。2回目以降は何も表示されず
+    /// 手がかりがなくなるので、許可の画面を直接開く。この URL は macOS 27.3 では
+    /// 「システムとアプリの保護の上書き」を開く（一覧に無いときは「＋」›「最近の要求」から選べる）。
     @objc private func requestAccessibility() {
         let options = [kAXTrustedCheckOptionPrompt.takeUnretainedValue(): true] as CFDictionary
         AXIsProcessTrustedWithOptions(options)
+        if let url = URL(string: "x-apple.systempreferences:com.apple.preference.security?Privacy_Accessibility") {
+            NSWorkspace.shared.open(url)
+        }
     }
 
     @objc private func showSettings() {

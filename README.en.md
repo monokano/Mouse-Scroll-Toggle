@@ -8,7 +8,7 @@ A desktop app for macOS
 
 ## Download
 
-[Mouse-Scroll-Toggle-140.zip](https://github.com/monokano/Mouse-Scroll-Toggle/releases/download/1.4.0/Mouse-Scroll-Toggle-140.zip)
+[Mouse-Scroll-Toggle-141.zip](https://github.com/monokano/Mouse-Scroll-Toggle/releases/download/1.4.1/Mouse-Scroll-Toggle-141.zip)
 <br>[Release notes](https://github.com/monokano/Mouse-Scroll-Toggle/releases)
 
 ## What it does
@@ -25,20 +25,42 @@ Mouse Scroll Toggle is a utility app that stops mouse scrolling. It runs from th
 
 For details, see the Mouse Scroll Toggle Help.
 
-### Allowing control of your Mac
+## Allowing control of your Mac
 
 To stop scrolling, Mouse Scroll Toggle needs permission to control your Mac. It uses this permission to receive scroll events and stop them. Without it, scrolling can't be stopped. When the permission is missing, the app lets you know in these ways:
 
-- The menu bar icon turns into a warning triangle. Clicking it shows a dialog asking for permission.
-- The Dock icon's menu shows "⚠️ Permission to control your Mac required". Choosing it shows a dialog asking for permission.
+- The menu bar icon turns into a warning triangle.
+- The Dock icon's menu shows "⚠️ Permission to control your Mac required".
+
+Click the icon or choose the menu item to open the place in System Settings where you set the permission. The first time, a dialog asking for permission also appears.
 
 ![Dialog](img/dialog.png)
 
-Click "Open System Settings" in the dialog to open the place where you set the permission.
+Where you set the permission depends on your version of macOS:
 
-![Dialog](img/system-setting.png)
+- macOS 26 or earlier: Privacy & Security › Accessibility
+- macOS 27 to 27.2: Privacy & Security › Device Control and Data Access
+- macOS 27.3 or later: Privacy & Security › System & App Protection Override
 
-Turn on Mouse Scroll Toggle. The permission is now granted.
+### macOS 27.2 or earlier
+
+Turn on Mouse Scroll Toggle in the list. The permission is now granted.
+
+![System Settings](img/system-setting.png)
+
+### macOS 27.3 or later
+
+Allow it like this:
+
+1. Click the "+" button below the list, then choose Mouse Scroll Toggle.
+
+2. In the dialog that appears, click "Override System Protections".
+
+3. On the confirmation screen, click every "OK" button, then click "Allow System & App Protection Override".
+
+4. Mouse Scroll Toggle appears in the list. The permission is now granted.
+
+   ![System Settings](img/system-setting-273.png)
 
 ## Requirements
 

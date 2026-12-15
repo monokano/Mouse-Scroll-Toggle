@@ -14,19 +14,29 @@
 <p>To stop scrolling, Mouse Scroll Toggle needs permission to control your Mac. It uses this permission to receive scroll input and stop it. Without it, scrolling can’t be stopped.</p>
 <p>When permission is missing, the app lets you know:</p>
 <ul>
-  <li>The menu bar icon changes to a warning triangle. Click it to see a dialog asking for permission.</li>
-  <li>The Dock icon’s menu shows “⚠️ Permission to control your Mac required.” Choose it to see a dialog asking for permission.</li>
+  <li>The menu bar icon changes to a warning triangle.</li>
+  <li>The Dock icon’s menu shows “⚠️ Permission to control your Mac required.”</li>
 </ul>
-<p>Click Open System Settings in the dialog to go straight to the place where you set the permission. To open it yourself, go to the place for your version of macOS:</p>
+<p>Click the icon or choose the menu item to open the place in System Settings where you set the permission. The first time, a dialog asking for permission also appears. To open it yourself, go to the place for your version of macOS:</p>
 <dl>
   <dt>macOS 26 or earlier</dt>
   <dd>Privacy &amp; Security › Accessibility</dd>
-  <dt>macOS 27 or later</dt>
+  <dt>macOS 27 to 27.2</dt>
   <dd>Privacy &amp; Security › Device Control and Data Access</dd>
+  <dt>macOS 27.3 or later</dt>
+  <dd>Privacy &amp; Security › System &amp; App Protection Override</dd>
 </dl>
+<p>In macOS 27.2 or earlier, allow it like this:</p>
 <ol class="steps">
   <li>Open the place above in System Settings.</li>
   <li>Turn on Mouse Scroll Toggle in the list. If it isn’t listed, click the <kbd>+</kbd> button and add Mouse Scroll Toggle from the Applications folder.</li>
+</ol>
+<p>In macOS 27.3 or later, Mouse Scroll Toggle is allowed if it’s in the list. If it isn’t listed, allow it like this:</p>
+<ol class="steps">
+  <li>Open the place above in System Settings.</li>
+  <li>Click the <kbd>+</kbd> button below the list, then choose Mouse Scroll Toggle under Recently Requested. If it isn’t there, choose Choose App… and select Mouse Scroll Toggle in the Applications folder.</li>
+  <li>In the dialog that appears, click Override System Protections.</li>
+  <li>On the confirmation screen, click every OK button, then click Allow System &amp; App Protection Override.</li>
 </ol>
 <div class="note">
   <strong>Note</strong>
