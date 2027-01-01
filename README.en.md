@@ -8,7 +8,7 @@ A desktop app for macOS
 
 ## Download
 
-[Mouse-Scroll-Toggle-141.zip](https://github.com/monokano/Mouse-Scroll-Toggle/releases/download/1.4.1/Mouse-Scroll-Toggle-141.zip)
+[Mouse-Scroll-Toggle-142.zip](https://github.com/monokano/Mouse-Scroll-Toggle/releases/download/1.4.2/Mouse-Scroll-Toggle-142.zip)
 <br>[Release notes](https://github.com/monokano/Mouse-Scroll-Toggle/releases)
 
 ## What it does
